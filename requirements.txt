@@ -1,0 +1,7 @@
+# Core dependencies
+click>=8.0.0
+rich>=13.0.0
+pygments>=2.15.0
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+pyperclip>=1.8.2
